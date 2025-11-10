@@ -31,12 +31,16 @@ Notes:
 
 ```bash
 source .venv/bin/activate
-# Deterministic loader mode (LangChain Playwright loader + heuristic discovery)
-python -m automation.orchestrator --url "https://example-dental.com" --location "Austin, TX" --mode loader
 
-# Autonomous OSAgent mode (Claude tool-calling + Playwright actions) with aggregation
-python -m automation.orchestrator --url "https://example-dental.com" --location "Austin, TX" \
-  --mode osagent --steps 25 --headless true --collect_subpages true --max_relevant_pages 5
+```
+
+Final tools-only OSAgent command (example)
+
+```bash
+source /Users/profacct/Documents/web-crawler/.venv/bin/activate
+python -m automation.orchestrator --url "https://freshdentalnc.com" --location "Concord" \
+  --mode osagent --steps 30 --headless true --collect_subpages true --max_relevant_pages 6 \
+  --model claude-sonnet-4-20250514 --trace true
 ```
 
 Outputs:
