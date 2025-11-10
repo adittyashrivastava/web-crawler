@@ -1,0 +1,24 @@
+{
+  "location": "Concord",
+  "practice_name": "Fresh Dental",
+  "city": "Concord",
+  "state": "NC",
+  "full_address": null,
+  "phone_number": "(704) 549-9922",
+  "emergency_phone_number": null,
+  "source_map": {
+    "practice_name": [
+      "https://freshdentalnc.com/concord-nc-fresh-dental/"
+    ],
+    "city": [
+      "https://freshdentalnc.com/concord-nc-fresh-dental/"
+    ],
+    "state": [
+      "https://freshdentalnc.com/concord-nc-fresh-dental/"
+    ],
+    "phone_number": [
+      "https://freshdentalnc.com/concord-nc-fresh-dental/"
+    ]
+  },
+  "confidence": 0.9
+}
